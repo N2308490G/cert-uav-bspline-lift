@@ -54,7 +54,7 @@ Official code, frozen continuous-certification oracle (`CQ40k-v1`), canonical be
 └── LICENSE
 ```
 
-> **Full 1,350-Run Milestone Checkpoint Archive (Release Asset):** All 5,400 intermediate search checkpoints (`checkpoint_{05000,10000,20000,40000}.json`) and 1,350 scrubbed `receipt.json` files (~103 MB compressed) are published as the GitHub Release `v1.0.0` asset `formal_wave4_all_1350_checkpoints.tar.gz` with its `SHA256SUMS.txt` manifest.
+> **Full 1,350-Run Milestone Checkpoint Archive (Release Asset):** All 5,400 intermediate search checkpoints (`checkpoint_{05000,10000,20000,40000}.json`) and 1,350 scrubbed `receipt.json` files (~103 MB compressed) are published in [Release `v1.0.0`](https://github.com/N2308490G/cert-uav-bspline-lift/releases/tag/v1.0.0) (`formal_wave4_all_1350_checkpoints.tar.gz` + `SHA256SUMS.txt`).
 
 ---
 
