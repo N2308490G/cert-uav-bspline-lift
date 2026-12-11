@@ -1,0 +1,1033 @@
+{
+  "total_runs": 1350,
+  "total_certified": 1225,
+  "cross_arm_scenario_mismatches": 0,
+  "unique_scenarios_total": 600,
+  "scenarios_by_k": {
+    "3": {
+      "unique_full_scenarios": 150,
+      "unique_geometries": 150,
+      "families": [
+        null
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        200.0,
+        600.0
+      ],
+      "node_y_min_max": [
+        200.0,
+        700.0
+      ],
+      "node_z_min_max": [
+        2.1501222975399474,
+        13.278616100556636
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "6": {
+      "unique_full_scenarios": 50,
+      "unique_geometries": 50,
+      "families": [
+        "certified_density"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        115.45359505040992,
+        642.894232855091
+      ],
+      "node_y_min_max": [
+        216.91827439701194,
+        675.5811657052861
+      ],
+      "node_z_min_max": [
+        19.966535168259572,
+        101.43593966957135
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "8": {
+      "unique_full_scenarios": 150,
+      "unique_geometries": 50,
+      "families": [
+        "certified_density"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        148.34489148795245,
+        717.6576673604796
+      ],
+      "node_y_min_max": [
+        131.8067071018485,
+        709.3657886926906
+      ],
+      "node_z_min_max": [
+        8.500525629703114,
+        94.80626634114445
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "10": {
+      "unique_full_scenarios": 50,
+      "unique_geometries": 50,
+      "families": [
+        "certified_large"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        159.8044589428277,
+        706.5312849664485
+      ],
+      "node_y_min_max": [
+        172.31456486211658,
+        721.6691330051416
+      ],
+      "node_z_min_max": [
+        1.4404027881995927,
+        83.6675003954923
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "15": {
+      "unique_full_scenarios": 100,
+      "unique_geometries": 50,
+      "families": [
+        "certified_large"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        49.787052515155935,
+        644.0992745912944
+      ],
+      "node_y_min_max": [
+        63.555890187190926,
+        690.2835666743209
+      ],
+      "node_z_min_max": [
+        0.18063419161499203,
+        100.40447099494358
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "20": {
+      "unique_full_scenarios": 50,
+      "unique_geometries": 50,
+      "families": [
+        "certified_large"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        80.36472993990921,
+        729.9838673663579
+      ],
+      "node_y_min_max": [
+        90.15564887630734,
+        739.5876583994543
+      ],
+      "node_z_min_max": [
+        0.5814560752056429,
+        90.50767788894343
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    },
+    "30": {
+      "unique_full_scenarios": 50,
+      "unique_geometries": 50,
+      "families": [
+        "certified_large"
+      ],
+      "starts": [
+        [
+          0.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "ends": [
+        [
+          800.0,
+          800.0,
+          100.0
+        ]
+      ],
+      "tmax_set": [
+        500.0
+      ],
+      "thresholds_set": [
+        1.0
+      ],
+      "num_peaks_set": [
+        3
+      ],
+      "peak_stats": {
+        "tuple_len": 5,
+        "col_0": [
+          200.0,
+          600.0
+        ],
+        "col_1": [
+          200.0,
+          500.0
+        ],
+        "col_2": [
+          90.0,
+          90.0
+        ],
+        "col_3": [
+          90.0,
+          90.0
+        ],
+        "col_4": [
+          150.0,
+          150.0
+        ]
+      },
+      "num_waves_set": [
+        0
+      ],
+      "sample_waves": [],
+      "num_nfz_set": [
+        0
+      ],
+      "nfz_stats": {},
+      "node_x_min_max": [
+        75.60607584894692,
+        749.9642563206728
+      ],
+      "node_y_min_max": [
+        57.188290691648284,
+        721.1552967139465
+      ],
+      "node_z_min_max": [
+        0.044282404675450596,
+        101.10364310819482
+      ],
+      "sample_peaks": [
+        [
+          200.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          600.0,
+          500.0,
+          90.0,
+          90.0,
+          150.0
+        ],
+        [
+          400.0,
+          200.0,
+          90.0,
+          90.0,
+          150.0
+        ]
+      ]
+    }
+  },
+  "cpu_by_cell": [
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 3,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 193.499558343,
+      "median_search_cpu_s": 156.775590335,
+      "median_query_cpu_s": 77.33568989449915,
+      "median_trace_overhead_cpu_s": 34.568784089000005,
+      "median_audit_cpu_s": 0.008138381500003788,
+      "median_total_wall_s": 193.6973037389689
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 3,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 199.436434012,
+      "median_search_cpu_s": 161.0125650105,
+      "median_query_cpu_s": 83.91333478950239,
+      "median_trace_overhead_cpu_s": 35.708536966500006,
+      "median_audit_cpu_s": 0.024010884999995596,
+      "median_total_wall_s": 199.63861084199743
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 3,
+      "q_mbit": 200,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 206.7514601165,
+      "median_search_cpu_s": 167.855353083,
+      "median_query_cpu_s": 88.63355142249975,
+      "median_trace_overhead_cpu_s": 36.26881360899998,
+      "median_audit_cpu_s": 0.010292831000001001,
+      "median_total_wall_s": 206.92514891998144
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 6,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 279.042095857,
+      "median_search_cpu_s": 226.3143515145,
+      "median_query_cpu_s": 112.21417876599864,
+      "median_trace_overhead_cpu_s": 51.49742273300001,
+      "median_audit_cpu_s": 0.015228749500010963,
+      "median_total_wall_s": 279.42118711950025
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 8,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 360.428803442,
+      "median_search_cpu_s": 291.5540186035,
+      "median_query_cpu_s": 149.3834388135001,
+      "median_trace_overhead_cpu_s": 64.85109858699994,
+      "median_audit_cpu_s": 0.017090873499995496,
+      "median_total_wall_s": 360.6734125355142
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 8,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 393.035005217,
+      "median_search_cpu_s": 322.5188808045,
+      "median_query_cpu_s": 178.7125759029977,
+      "median_trace_overhead_cpu_s": 65.87864564149999,
+      "median_audit_cpu_s": 0.049669810499977984,
+      "median_total_wall_s": 393.22146802500356
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 8,
+      "q_mbit": 200,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 548.4302976165,
+      "median_search_cpu_s": 476.8742705785,
+      "median_query_cpu_s": 339.6447470629985,
+      "median_trace_overhead_cpu_s": 67.05385178899996,
+      "median_audit_cpu_s": 0.21638397700002088,
+      "median_total_wall_s": 548.8865267724614
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 10,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 440.66543658449996,
+      "median_search_cpu_s": 354.977479227,
+      "median_query_cpu_s": 195.5074588660003,
+      "median_trace_overhead_cpu_s": 79.701165132,
+      "median_audit_cpu_s": 0.026830299500005594,
+      "median_total_wall_s": 441.27748019248247
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 15,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 545.7169119465,
+      "median_search_cpu_s": 442.6282867225,
+      "median_query_cpu_s": 234.9336098835039,
+      "median_trace_overhead_cpu_s": 97.71057250699997,
+      "median_audit_cpu_s": 0.027844358999971064,
+      "median_total_wall_s": 546.2711739995284
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 15,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 615.473443975,
+      "median_search_cpu_s": 507.47976719400003,
+      "median_query_cpu_s": 295.47111124150297,
+      "median_trace_overhead_cpu_s": 104.27187611350007,
+      "median_audit_cpu_s": 0.07539512049999075,
+      "median_total_wall_s": 615.925053044979
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 20,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 729.306277047,
+      "median_search_cpu_s": 599.0510825525,
+      "median_query_cpu_s": 335.792100184501,
+      "median_trace_overhead_cpu_s": 128.11908653850008,
+      "median_audit_cpu_s": 0.04637275700002874,
+      "median_total_wall_s": 729.6360030205105
+    },
+    {
+      "arm": "A14_OrthogonalSubspaceLift",
+      "k": 30,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 1015.7679465565,
+      "median_search_cpu_s": 854.315076003,
+      "median_query_cpu_s": 503.8561316680045,
+      "median_trace_overhead_cpu_s": 170.77191532649994,
+      "median_audit_cpu_s": 0.052092695000055755,
+      "median_total_wall_s": 1016.1721946719917
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 6,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 277.016699896,
+      "median_search_cpu_s": 219.93148310750001,
+      "median_query_cpu_s": 107.07535707550083,
+      "median_trace_overhead_cpu_s": 53.557396044000015,
+      "median_audit_cpu_s": 0.01190350000001672,
+      "median_total_wall_s": 277.2011190559715
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 8,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 349.31944488399995,
+      "median_search_cpu_s": 283.057910272,
+      "median_query_cpu_s": 143.6701059565002,
+      "median_trace_overhead_cpu_s": 64.52707820199998,
+      "median_audit_cpu_s": 0.016106928999988668,
+      "median_total_wall_s": 349.66401234199293
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 8,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 388.5673297195,
+      "median_search_cpu_s": 316.50701486750006,
+      "median_query_cpu_s": 173.5219653960001,
+      "median_trace_overhead_cpu_s": 70.42295763249999,
+      "median_audit_cpu_s": 0.21500657750002006,
+      "median_total_wall_s": 389.09833504701965
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 8,
+      "q_mbit": 200,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 527.1037176955,
+      "median_search_cpu_s": 458.08398131800004,
+      "median_query_cpu_s": 318.20403565699905,
+      "median_trace_overhead_cpu_s": 67.68549472299998,
+      "median_audit_cpu_s": 0.22068451000001232,
+      "median_total_wall_s": 527.4284544059774
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 10,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 434.7883145495,
+      "median_search_cpu_s": 351.391573722,
+      "median_query_cpu_s": 185.1372336489989,
+      "median_trace_overhead_cpu_s": 80.10333530199998,
+      "median_audit_cpu_s": 0.02194403699996883,
+      "median_total_wall_s": 435.2932349600014
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 15,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 539.35211333,
+      "median_search_cpu_s": 440.099953839,
+      "median_query_cpu_s": 229.261338453,
+      "median_trace_overhead_cpu_s": 98.03132828849999,
+      "median_audit_cpu_s": 0.02546332499997561,
+      "median_total_wall_s": 539.7262070374563
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 15,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 560.7428624045,
+      "median_search_cpu_s": 451.296707783,
+      "median_query_cpu_s": 240.18260127499886,
+      "median_trace_overhead_cpu_s": 104.42252046949994,
+      "median_audit_cpu_s": 0.029612983499987422,
+      "median_total_wall_s": 561.2023070449941
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 20,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 726.154022773,
+      "median_search_cpu_s": 593.6999300079999,
+      "median_query_cpu_s": 331.95169538050055,
+      "median_trace_overhead_cpu_s": 130.17445783250002,
+      "median_audit_cpu_s": 0.036688255999990815,
+      "median_total_wall_s": 726.5344340309966
+    },
+    {
+      "arm": "A6_CQ40k_v1",
+      "k": 30,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 46,
+      "median_total_cpu_s": 1031.441349619,
+      "median_search_cpu_s": 881.3381640545,
+      "median_query_cpu_s": 564.4476586590029,
+      "median_trace_overhead_cpu_s": 147.52472106549993,
+      "median_audit_cpu_s": 0.05455909400006931,
+      "median_total_wall_s": 1032.0444948159857
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 3,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 274.446072979,
+      "median_search_cpu_s": 238.672116936,
+      "median_query_cpu_s": 172.19419730399812,
+      "median_trace_overhead_cpu_s": 31.340920450500008,
+      "median_audit_cpu_s": 0.008729986999981065,
+      "median_total_wall_s": 274.6899104054901
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 3,
+      "q_mbit": 80,
+      "n": 50,
+      "certified": 50,
+      "median_total_cpu_s": 277.23678801150004,
+      "median_search_cpu_s": 244.168141339,
+      "median_query_cpu_s": 174.39067895499903,
+      "median_trace_overhead_cpu_s": 29.759296183500012,
+      "median_audit_cpu_s": 0.016558748500017373,
+      "median_total_wall_s": 277.41996581148123
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 3,
+      "q_mbit": 200,
+      "n": 50,
+      "certified": 42,
+      "median_total_cpu_s": 277.906230851,
+      "median_search_cpu_s": 247.5361609405,
+      "median_query_cpu_s": 187.1661452555005,
+      "median_trace_overhead_cpu_s": 26.965081451499984,
+      "median_audit_cpu_s": 0.023662531000027798,
+      "median_total_wall_s": 278.1160353604937
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 8,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 35,
+      "median_total_cpu_s": 524.7838491385,
+      "median_search_cpu_s": 483.4968693725,
+      "median_query_cpu_s": 400.3399887845029,
+      "median_trace_overhead_cpu_s": 40.87854366999994,
+      "median_audit_cpu_s": 0.02311247599996591,
+      "median_total_wall_s": 525.1016554679954
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 15,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 2,
+      "median_total_cpu_s": 949.5135705845,
+      "median_search_cpu_s": 910.133338481,
+      "median_query_cpu_s": 810.7234524225025,
+      "median_trace_overhead_cpu_s": 42.19667571599996,
+      "median_audit_cpu_s": 0.035807571999953325,
+      "median_total_wall_s": 950.0630965810269
+    },
+    {
+      "arm": "MDE_CH_CQ40k_v1",
+      "k": 30,
+      "q_mbit": 40,
+      "n": 50,
+      "certified": 0,
+      "median_total_cpu_s": 1801.100592256,
+      "median_search_cpu_s": 1743.137879799,
+      "median_query_cpu_s": 1621.6234198190027,
+      "median_trace_overhead_cpu_s": 48.37390649650001,
+      "median_audit_cpu_s": 0.06522013999995124,
+      "median_total_wall_s": 1801.453314362967
+    }
+  ]
+}

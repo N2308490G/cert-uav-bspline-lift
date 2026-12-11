@@ -1,0 +1,62 @@
+{
+  "K3_Q40_s5037_A14": {
+    "job_id": "W4__A14_OrthogonalSubspaceLift__k3__q40__s5037",
+    "arm": "A14_OrthogonalSubspaceLift",
+    "energy_kj": 16.29490083500364,
+    "flight_kj": 15.96781959988916,
+    "comm_kj": 0.32708123511448156,
+    "duration_s": 110.02621451189556,
+    "min_clearance_m": 14.94634722268762,
+    "max_speed_m_s": 19.694113993087775,
+    "max_acc_m_s2": 1.9961402833908508,
+    "min_cert_lower_mbit": 40.05271177608344
+  },
+  "K3_Q40_s5037_MDE": {
+    "job_id": "W4__MDE_CH_CQ40k_v1__k3__q40__s5037",
+    "arm": "MDE_CH_CQ40k_v1",
+    "energy_kj": 44.72926876988597,
+    "flight_kj": 43.61791308256217,
+    "comm_kj": 1.1113556873238013,
+    "duration_s": 299.6923587398819,
+    "min_clearance_m": 9.587675666717473,
+    "max_speed_m_s": 26.993654090154948,
+    "max_acc_m_s2": 1.6286455831168134,
+    "min_cert_lower_mbit": 40.422807437958085
+  },
+  "K15_Q40_s5032_A14": {
+    "job_id": "W4__A14_OrthogonalSubspaceLift__k15__q40__s5032",
+    "arm": "A14_OrthogonalSubspaceLift",
+    "energy_kj": 32.333037123159556,
+    "flight_kj": 30.337445304081122,
+    "comm_kj": 1.9955918190784347,
+    "duration_s": 199.71307135068693,
+    "min_clearance_m": 19.289045164724,
+    "max_speed_m_s": 20.733838766210955,
+    "max_acc_m_s2": 1.9962683688980292,
+    "min_cert_lower_mbit": 40.000000008000036
+  },
+  "K15_Q40_s5032_A6": {
+    "job_id": "W4__A6_CQ40k_v1__k15__q40__s5032",
+    "arm": "A6_CQ40k_v1",
+    "energy_kj": 51.43039355914087,
+    "flight_kj": 48.13610639809486,
+    "comm_kj": 3.2942871610460025,
+    "duration_s": 325.6738230646418,
+    "min_clearance_m": 21.837077875778846,
+    "max_speed_m_s": 12.436481360751582,
+    "max_acc_m_s2": 1.9999992000002405,
+    "min_cert_lower_mbit": 44.46529382228874
+  },
+  "K15_Q40_s5032_MDE": {
+    "job_id": "W4__MDE_CH_CQ40k_v1__k15__q40__s5032",
+    "arm": "MDE_CH_CQ40k_v1",
+    "energy_kj": 76.11716702632455,
+    "flight_kj": 72.32496821402361,
+    "comm_kj": 3.7921988123009394,
+    "duration_s": 489.91680128854586,
+    "min_clearance_m": 2.5284623536580995,
+    "max_speed_m_s": 22.47241460253041,
+    "max_acc_m_s2": 1.7293423945213446,
+    "min_cert_lower_mbit": 47.50747623474898
+  }
+}

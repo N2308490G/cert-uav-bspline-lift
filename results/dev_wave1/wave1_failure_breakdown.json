@@ -1,0 +1,168 @@
+{
+  "total_primary_p100": 1260,
+  "search_feasible": 1251,
+  "certified": 102,
+  "failed_total": 1149,
+  "cert_status_counts_on_failed": {
+    "sample_violation": 1146,
+    "data_unresolved": 2,
+    "geometry_unresolved": 1
+  },
+  "missing_receipts": 0,
+  "marginal_violation_counts": {
+    "accel": 609,
+    "data": 924,
+    "speed": 78,
+    "terrain": 175
+  },
+  "combination_counts": {
+    "data": 405,
+    "accel+data": 345,
+    "accel": 149,
+    "terrain+data": 97,
+    "accel+speed+data": 37,
+    "accel+terrain+data": 30,
+    "accel+speed": 28,
+    "terrain": 28,
+    "accel+terrain": 16,
+    "speed+data": 6,
+    "accel+speed+terrain+data": 4,
+    "speed": 3,
+    "other_cert_status:geometry_unresolved": 1
+  },
+  "data_any_within_1_01pct_p100_bias": 476,
+  "data_only_within_1_01pct_p100_bias": 227,
+  "by_arm": {
+    "A1": {
+      "accel": 86,
+      "data": 150,
+      "speed": 8,
+      "terrain": 4
+    },
+    "A2": {
+      "accel": 84,
+      "data": 148,
+      "speed": 8,
+      "terrain": 6
+    },
+    "A3": {
+      "accel": 97,
+      "data": 136,
+      "terrain": 6,
+      "speed": 31
+    },
+    "A4": {
+      "data": 142,
+      "accel": 107,
+      "speed": 31,
+      "terrain": 24
+    },
+    "A5": {
+      "accel": 200,
+      "data": 204,
+      "terrain": 10
+    },
+    "B0": {
+      "accel": 35,
+      "terrain": 125,
+      "data": 144
+    }
+  },
+  "by_q": {
+    "40": {
+      "accel": 155,
+      "data": 96,
+      "speed": 5,
+      "terrain": 28
+    },
+    "60": {
+      "accel": 129,
+      "data": 108,
+      "speed": 3,
+      "terrain": 24
+    },
+    "80": {
+      "data": 143,
+      "accel": 107,
+      "speed": 8,
+      "terrain": 27
+    },
+    "100": {
+      "data": 146,
+      "accel": 81,
+      "speed": 18,
+      "terrain": 26
+    },
+    "120": {
+      "data": 144,
+      "accel": 57,
+      "speed": 17,
+      "terrain": 21
+    },
+    "160": {
+      "data": 146,
+      "accel": 55,
+      "speed": 26,
+      "terrain": 25
+    },
+    "200": {
+      "data": 141,
+      "terrain": 24,
+      "accel": 25,
+      "speed": 1
+    }
+  },
+  "magnitude_stats": {
+    "accel_excess_m_s2": {
+      "n": 609,
+      "min": 7.935704561035095e-06,
+      "p25": 0.1176238404833474,
+      "median": 0.23125147647183875,
+      "p75": 0.479497611658509,
+      "p95": 0.8574404862867984,
+      "max": 1.1610368463186314
+    },
+    "speed_excess_m_s": {
+      "n": 78,
+      "min": 0.007930283333806187,
+      "p25": 0.42833630750268625,
+      "median": 1.1833294459411974,
+      "p75": 1.9331122570747503,
+      "p95": 2.4897003722883255,
+      "max": 3.284662402950701
+    },
+    "terrain_clearance_deficit_m": {
+      "n": 175,
+      "min": 0.0005840830221757187,
+      "p25": 0.04888609318231829,
+      "median": 0.141299620946711,
+      "p75": 0.30072876334779153,
+      "p95": 0.6036966987200145,
+      "max": 1.2798445519178614
+    },
+    "data_shortfall_pct": {
+      "n": 924,
+      "min": 0.00019742276850820417,
+      "p25": 0.5237045544310632,
+      "median": 0.9872631562590897,
+      "p75": 1.8065334102782298,
+      "p95": 100.0,
+      "max": 100.0
+    }
+  },
+  "unexplained_count": 1,
+  "unexplained_sample": [
+    {
+      "job_id": "w1-primary-B0_Joint_DE-k3-q120-m13-P100-map0-s1016",
+      "cert_status": "geometry_unresolved",
+      "min_clr": 0.5069126036055422,
+      "max_spd": 8.940301097858852,
+      "max_acc": 0.29723032495823204,
+      "min_data": 124.73635648909756,
+      "min_cert_lo": null,
+      "q": 120.0,
+      "violation": 0.0,
+      "root_uncertain": 1.4648437500076883e-05
+    }
+  ]
+}

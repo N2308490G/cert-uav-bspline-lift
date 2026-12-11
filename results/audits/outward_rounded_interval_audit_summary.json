@@ -1,0 +1,145 @@
+{
+  "total_audited": 1225,
+  "cpp_fe_upward_depth22_strict_pass": 1224,
+  "resolved_by_50digit_mpmath_iv": 1,
+  "final_strict_zero_tol_pass": 1225,
+  "final_strict_zero_tol_pass_pct": 100.0,
+  "data_levels_used": {
+    "11": 779,
+    "13": 208,
+    "16": 238,
+    "17": 0
+  },
+  "margins_all_1225": {
+    "duration_s": {
+      "n": 1225,
+      "min": 3.789561257387201e-14,
+      "p01": 4.58662357324642,
+      "p05": 18.9469793135717,
+      "p25": 134.381755016093,
+      "median": 233.021204796587,
+      "p75": 316.753812723518,
+      "max": 403.663946542643,
+      "strict_nonneg_count": 1225
+    },
+    "box_m": {
+      "n": 1225,
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "max": 0.0,
+      "strict_nonneg_count": 1225
+    },
+    "clearance_m": {
+      "n": 1225,
+      "min": 1.67511871040916e-08,
+      "p01": 5.73059223540895e-06,
+      "p05": 0.00150842014463138,
+      "p25": 0.0869214389542848,
+      "median": 0.412776645298408,
+      "p75": 1.1892784497928,
+      "max": 12.4117640770594,
+      "strict_nonneg_count": 1225
+    },
+    "speed_m_s": {
+      "n": 1225,
+      "min": 0.0252979992291494,
+      "p01": 0.649743575552912,
+      "p05": 4.5003469797381,
+      "p25": 8.90333476419416,
+      "median": 11.4216074386654,
+      "p75": 13.5943619713621,
+      "max": 20.3014410122899,
+      "strict_nonneg_count": 1225
+    },
+    "acc_m_s2": {
+      "n": 1225,
+      "min": 3.51789752883747e-09,
+      "p01": 3.64159431498479e-08,
+      "p05": 1.44385054579033e-07,
+      "p25": 0.000110442203439032,
+      "median": 0.0061650151992243,
+      "p75": 0.278979523522109,
+      "max": 1.8354207499984,
+      "strict_nonneg_count": 1225
+    },
+    "data_mbit": {
+      "n": 1225,
+      "min": 5.07327513332712e-11,
+      "p01": 4.00910948883393e-09,
+      "p05": 8.1118258776769e-09,
+      "p25": 0.0140280197071192,
+      "median": 0.142574912224739,
+      "p75": 1.38671264138406,
+      "max": 42.9221632625318,
+      "strict_nonneg_count": 1225
+    }
+  },
+  "by_arm": {
+    "A14_OrthogonalSubspaceLift": {
+      "count": 600,
+      "strict_zero_tol_pass": 600,
+      "min_clearance_margin_m": 6.27839422833177e-05,
+      "median_clearance_margin_m": 0.414477923970609,
+      "min_speed_margin_m_s": 0.29738134769951,
+      "min_acc_margin_m_s2": 4.34281146599603e-08,
+      "median_acc_margin_m_s2": 0.008910087486075476,
+      "min_data_margin_mbit": 8.04039501645093e-09,
+      "median_data_margin_mbit": 0.056146399833277655,
+      "min_duration_margin_s": 3.789561257387201e-14
+    },
+    "A6_CQ40k_v1": {
+      "count": 446,
+      "strict_zero_tol_pass": 446,
+      "min_clearance_margin_m": 0.000267165196390807,
+      "median_clearance_margin_m": 0.5608986984696365,
+      "min_speed_margin_m_s": 4.08181267377639,
+      "min_acc_margin_m_s2": 3.51789752883747e-09,
+      "median_acc_margin_m_s2": 7.999997505558915e-07,
+      "min_data_margin_mbit": 8.10378253390809e-09,
+      "median_data_margin_mbit": 1.26149861099689,
+      "min_duration_margin_s": 11.08455811789
+    },
+    "MDE_CH_CQ40k_v1": {
+      "count": 179,
+      "strict_zero_tol_pass": 179,
+      "min_clearance_margin_m": 1.67511871040916e-08,
+      "median_clearance_margin_m": 0.105853379115402,
+      "min_speed_margin_m_s": 0.0252979992291494,
+      "min_acc_margin_m_s2": 0.00141292533060345,
+      "median_acc_margin_m_s2": 1.21944458680291,
+      "min_data_margin_mbit": 5.07327513332712e-11,
+      "median_data_margin_mbit": 0.422807438018865,
+      "min_duration_margin_s": 0.00926427410445286
+    }
+  },
+  "mpmath50_crosscheck_data": [
+    {
+      "job_id": "W4__A14_OrthogonalSubspaceLift__k20__q40__s5036",
+      "level": 11,
+      "k": 19,
+      "cpp_margin": 8.06138444886529e-09,
+      "mp50_margin": 8.063019932517526e-09,
+      "diff": 1.6354836522362205e-12
+    },
+    {
+      "job_id": "W4__A6_CQ40k_v1__k30__q40__s5041",
+      "level": 11,
+      "k": 27,
+      "cpp_margin": 8.10378253390809e-09,
+      "mp50_margin": 8.105530276163721e-09,
+      "diff": 1.7477422556311428e-12
+    },
+    {
+      "job_id": "W4__MDE_CH_CQ40k_v1__k3__q80__s5021",
+      "level": 11,
+      "k": 0,
+      "cpp_margin": 0.00503379728608878,
+      "mp50_margin": 0.005033797289900522,
+      "diff": 3.81174172087162e-12
+    }
+  ]
+}

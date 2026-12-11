@@ -1,0 +1,90 @@
+{
+  "stage": "done",
+  "elapsed_s": 650.3,
+  "total": 120,
+  "done": 120,
+  "failed": [],
+  "formal_seed_accesses": 0,
+  "rows": [
+    {
+      "K": 6,
+      "Q_Mbit": 40,
+      "a14_cert": 30,
+      "a6_cert": 30,
+      "both_cert": 30,
+      "wins_vs_a6": 30,
+      "a14_med_kj": 19.8256,
+      "a6_med_kj": 22.6807,
+      "med_savings_pct": 11.76,
+      "med_prolong_query": 10090,
+      "prolong_reasons": {
+        "coarse_stagnation_lt_0p5pct_over_4k": 27,
+        "cap_20000": 3
+      },
+      "p_raw": 1.862645149230957e-09,
+      "a14_med_cpu_s": 269.26,
+      "a6_med_cpu_s": 277.03,
+      "p_holm": 7.450580596923828e-09
+    },
+    {
+      "K": 8,
+      "Q_Mbit": 80,
+      "a14_cert": 30,
+      "a6_cert": 30,
+      "both_cert": 30,
+      "wins_vs_a6": 14,
+      "a14_med_kj": 31.9332,
+      "a6_med_kj": 31.7047,
+      "med_savings_pct": -0.55,
+      "med_prolong_query": 9566,
+      "prolong_reasons": {
+        "coarse_stagnation_lt_0p5pct_over_4k": 29,
+        "cap_20000": 1
+      },
+      "p_raw": 0.5698575973510742,
+      "a14_med_cpu_s": 367.76,
+      "a6_med_cpu_s": 318.84,
+      "p_holm": 0.5698575973510742
+    },
+    {
+      "K": 8,
+      "Q_Mbit": 200,
+      "a14_cert": 30,
+      "a6_cert": 30,
+      "both_cert": 30,
+      "wins_vs_a6": 12,
+      "a14_med_kj": 73.4295,
+      "a6_med_kj": 71.9977,
+      "med_savings_pct": -2.32,
+      "med_prolong_query": 2004,
+      "prolong_reasons": {
+        "coarse_infeasible_rescue_2k": 30
+      },
+      "p_raw": 0.06056523136794567,
+      "a14_med_cpu_s": 474.37,
+      "a6_med_cpu_s": 432.16,
+      "p_holm": 0.12113046273589134
+    },
+    {
+      "K": 15,
+      "Q_Mbit": 80,
+      "a14_cert": 30,
+      "a6_cert": 30,
+      "both_cert": 30,
+      "wins_vs_a6": 30,
+      "a14_med_kj": 41.761,
+      "a6_med_kj": 50.9375,
+      "med_savings_pct": 17.56,
+      "med_prolong_query": 15609,
+      "prolong_reasons": {
+        "cap_20000": 5,
+        "coarse_stagnation_lt_0p5pct_over_4k": 25
+      },
+      "p_raw": 1.862645149230957e-09,
+      "a14_med_cpu_s": 549.24,
+      "a6_med_cpu_s": 510.86,
+      "p_holm": 7.450580596923828e-09
+    }
+  ],
+  "utc": "2026-12-10T17:02:37.321947+00:00"
+}

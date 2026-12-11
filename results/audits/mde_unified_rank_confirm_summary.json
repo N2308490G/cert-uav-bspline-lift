@@ -1,0 +1,68 @@
+{
+  "total_runs": 202,
+  "total_unified_certified": 169,
+  "total_frozen_certified_on_subset": 179,
+  "cells": {
+    "K3_Q40": {
+      "n_runs": 50,
+      "frozen_certified": 50,
+      "unified_certified": 50,
+      "frozen_median_kj": 43.52909511227633,
+      "unified_median_kj": 41.643310287104356,
+      "unified_vs_frozen_paired_n": 50,
+      "unified_vs_frozen_median_change_pct": 0.9299322215455345,
+      "unified_vs_frozen_wilcoxon_p": 0.766732668436843,
+      "a14_vs_unified_mde_wins": "50/50",
+      "a14_vs_unified_mde_median_saving_pct": 61.674973234598525
+    },
+    "K3_Q80": {
+      "n_runs": 50,
+      "frozen_certified": 50,
+      "unified_certified": 50,
+      "frozen_median_kj": 53.72391586340537,
+      "unified_median_kj": 50.91524061850306,
+      "unified_vs_frozen_paired_n": 50,
+      "unified_vs_frozen_median_change_pct": 2.0938515120453025,
+      "unified_vs_frozen_wilcoxon_p": 0.2695104487517437,
+      "a14_vs_unified_mde_wins": "50/50",
+      "a14_vs_unified_mde_median_saving_pct": 58.51104436030855
+    },
+    "K3_Q200": {
+      "n_runs": 50,
+      "frozen_certified": 42,
+      "unified_certified": 41,
+      "frozen_median_kj": 74.11273962567614,
+      "unified_median_kj": 73.70642529450508,
+      "unified_vs_frozen_paired_n": 36,
+      "unified_vs_frozen_median_change_pct": 1.189168139086525,
+      "unified_vs_frozen_wilcoxon_p": 0.7978891460807063,
+      "a14_vs_unified_mde_wins": "41/41",
+      "a14_vs_unified_mde_median_saving_pct": 40.68798685265756
+    },
+    "K8_Q40": {
+      "n_runs": 50,
+      "frozen_certified": 35,
+      "unified_certified": 28,
+      "frozen_median_kj": 71.21763571097384,
+      "unified_median_kj": 68.61977137659588,
+      "unified_vs_frozen_paired_n": 21,
+      "unified_vs_frozen_median_change_pct": 0.7853375542567318,
+      "unified_vs_frozen_wilcoxon_p": 0.8116779327392578,
+      "a14_vs_unified_mde_wins": "28/28",
+      "a14_vs_unified_mde_median_saving_pct": 65.72387950009036
+    },
+    "K15_Q40": {
+      "n_runs": 2,
+      "frozen_certified": 2,
+      "unified_certified": 0,
+      "frozen_median_kj": 77.97697231534843,
+      "unified_median_kj": null,
+      "unified_vs_frozen_paired_n": 0,
+      "unified_vs_frozen_median_change_pct": null,
+      "unified_vs_frozen_wilcoxon_p": null,
+      "a14_vs_unified_mde_wins": "0/0",
+      "a14_vs_unified_mde_median_saving_pct": null
+    }
+  },
+  "total_a14_vs_unified_wins": "169/169"
+}

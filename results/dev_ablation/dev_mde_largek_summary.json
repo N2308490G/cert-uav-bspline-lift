@@ -1,0 +1,56 @@
+{
+  "stage": "done",
+  "elapsed_s": 3014.4,
+  "total": 90,
+  "done": 90,
+  "failed": [],
+  "formal_seed_accesses": 0,
+  "rows": [
+    {
+      "K": 8,
+      "Q_Mbit": 40,
+      "a14_cert": 30,
+      "mde_cert": 26,
+      "both_cert": 26,
+      "a14_wins_vs_mde": 26,
+      "a14_med_kj": 22.9972,
+      "mde_med_kj": 70.1902,
+      "a14_savings_vs_mde_pct": 67.25,
+      "a14_med_cpu_s": 314.24,
+      "mde_med_cpu_s": 500.17,
+      "p_raw": 2.9802322387695312e-08,
+      "p_holm": 8.940696716308594e-08
+    },
+    {
+      "K": 15,
+      "Q_Mbit": 40,
+      "a14_cert": 30,
+      "mde_cert": 1,
+      "both_cert": 1,
+      "a14_wins_vs_mde": 1,
+      "a14_med_kj": 30.91,
+      "mde_med_kj": 76.6054,
+      "a14_savings_vs_mde_pct": 59.65,
+      "a14_med_cpu_s": 538.06,
+      "mde_med_cpu_s": 843.31,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "K": 30,
+      "Q_Mbit": 40,
+      "a14_cert": 30,
+      "mde_cert": 0,
+      "both_cert": 0,
+      "a14_wins_vs_mde": 0,
+      "a14_med_kj": null,
+      "mde_med_kj": null,
+      "a14_savings_vs_mde_pct": null,
+      "a14_med_cpu_s": 982.82,
+      "mde_med_cpu_s": 1591.86,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    }
+  ],
+  "utc": "2026-12-10T19:41:18.232255+00:00"
+}

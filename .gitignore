@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+audit/iv_audit_v2
+audit/iv_audit_inputs.txt
+audit/iv_audit_out.csv
+runs/
+*.log

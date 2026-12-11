@@ -1,0 +1,120 @@
+{
+  "blocks": {
+    "Block_A_K3_Published": {
+      "arms": [
+        "A14_OrthogonalSubspaceLift",
+        "MDE_CH_CQ40k_v1"
+      ],
+      "cells": [
+        [
+          3,
+          40
+        ],
+        [
+          3,
+          80
+        ],
+        [
+          3,
+          200
+        ]
+      ]
+    },
+    "Block_B_LargeK_Q40": {
+      "arms": [
+        "A14_OrthogonalSubspaceLift",
+        "A6_CQ40k_v1"
+      ],
+      "cells": [
+        [
+          6,
+          40
+        ],
+        [
+          8,
+          40
+        ],
+        [
+          10,
+          40
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          30,
+          40
+        ]
+      ]
+    },
+    "Block_C_MultiDemand": {
+      "arms": [
+        "A14_OrthogonalSubspaceLift",
+        "A6_CQ40k_v1"
+      ],
+      "cells": [
+        [
+          8,
+          80
+        ],
+        [
+          8,
+          200
+        ],
+        [
+          15,
+          80
+        ]
+      ]
+    },
+    "Block_D_MDE_LargeK": {
+      "arms": [
+        "MDE_CH_CQ40k_v1"
+      ],
+      "cells": [
+        [
+          8,
+          40
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          30,
+          40
+        ]
+      ]
+    }
+  },
+  "budget": 40000,
+  "code_sha256": {
+    "native/cq_core.cpp": "1a522427ca31b8176b81269eeed77b851ec1924ce54e8b999097c2b610afe4d5",
+    "native/frozen_base.cpp": "8dd14bf8324b32f66d8bf7bb090804d0c63beefdb28b9a519c7e27882affc084",
+    "native/libcq_physics.so": "bf539118ad035805770c78270027065e8a538898ce052800c6fae08a50930a18",
+    "src/cq_algorithms.py": "4a06158d4ee3651860babc4ee4559818f6f012e6ed63200b23c4bec8839d78f2",
+    "src/cq_contract.py": "ff459a3287bb38200b34d229b6ae00585ac07e339876672d45f6c24636bb6bb5",
+    "src/cq_physics.py": "64124c7689d3344820f6ae28658617120ac9d18d51ec28027fc56542d5aa59f6",
+    "src/cq_runner.py": "8b322da46e63e8223a32d825ee5b8fc155f97cd218819136e2338b205b8879a1",
+    "src/run_wave4_pool.py": "783bb297b58894737af7652da345bb6619581c37caf72dcc4e7d0c8cb9557d5a"
+  },
+  "contract": "CQ40k-v1",
+  "created_utc": "2026-12-11T00:35:26.641097+00:00",
+  "exec_note": "Fresh clean directory after catching 0-eval DEV seed guard in cq_physics.py line 74 and permit allowed/expires_at keys; zero formal seeds were evaluated in prior aborted directory.",
+  "formal_seeds": [
+    5000,
+    5049
+  ],
+  "num_seeds": 50,
+  "primary_endpoints": [
+    "Continuous C4097 certification rate (certified & hard_feasible)",
+    "Paired certified energy (kJ), Wilcoxon two-sided with Holm-Bonferroni correction across cells",
+    "Total process CPU time (s) under identical CQ40k-v1 40,000-query budget"
+  ],
+  "wave": "Formal_Wave4_A14_CQ40k_v1"
+}
